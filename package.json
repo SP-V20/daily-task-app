@@ -1,0 +1,17 @@
+{
+  "name": "daily-task-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js + Express.js app to manage daily tasks with a static HTML frontend.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "SP",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
